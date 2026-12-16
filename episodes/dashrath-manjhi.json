@@ -1,0 +1,98 @@
+{
+  "title": "जिसने पहाड़ में रास्ता बनाया",
+  "slug": "dashrath-manjhi",
+  "sources": [
+    "https://indianexpress.com/article/news-archive/web/the-man-who-made-way-for-progress/",
+    "https://cdnbbsr.s3waas.gov.in/s324917db15c4e37e421866448c9ab23d8/uploads/2024/12/202412241318726865.pdf#page=42"
+  ],
+  "characters": [
+    {
+      "id": "manjhi",
+      "description": "A slim Bihari laborer in a cream cotton shirt and a muted brick-red gamcha, dark wavy hair and weathered brown skin.",
+      "skin": "#9A6043",
+      "outfit": "#C9B383",
+      "accent": "#AD4D3E",
+      "hair": "waves",
+      "hair_color": "#26292A",
+      "build": "slim"
+    },
+    {
+      "id": "older-manjhi",
+      "description": "The same Bihari laborer years later with silver hair, in a cream shirt and brick-red gamcha.",
+      "skin": "#9A6043",
+      "outfit": "#C9B383",
+      "accent": "#AD4D3E",
+      "hair": "waves",
+      "hair_color": "#ABA293",
+      "build": "slim"
+    },
+    {
+      "id": "villager",
+      "description": "A villager from rural Bihar wearing a muted green cotton shirt.",
+      "skin": "#AD7550",
+      "outfit": "#688270",
+      "accent": "#E6B368",
+      "hair": "short",
+      "hair_color": "#342A27",
+      "build": "average"
+    }
+  ],
+  "scenes": [
+    {
+      "setting": "pass",
+      "light": "dawn",
+      "shot": "wide",
+      "visual": "The finished path leads through stone walls to the fields beyond.",
+      "cast": [],
+      "lines": ["यह रास्ता किसी मशीन ने नहीं बनाया।", "एक आदमी ने इसे पहाड़ काटकर बनाया।"],
+      "cuts": [
+        {"line": 2, "setting": "ridge", "shot": "close", "light": "day", "cast": [{"id": "manjhi", "pose": "chisel", "x": 0.44}]}
+      ]
+    },
+    {
+      "setting": "village",
+      "light": "day",
+      "shot": "wide",
+      "visual": "Mud houses and fields across rural Gehlaur under distant hills.",
+      "cast": [],
+      "lines": ["ये कहानी है बिहार के गेहलौर गाँव की।", "पास के कस्बे तक जाने के लिए पहाड़ी का चक्कर लगाना पड़ता था।"],
+      "cuts": [
+        {"line": 2, "setting": "ridge", "cast": [{"id": "villager", "pose": "walk", "x": 0.30, "facing": "left"}]}
+      ]
+    },
+    {
+      "setting": "ridge",
+      "light": "dusk",
+      "shot": "wide",
+      "visual": "The long detour disappears around the ridge at dusk. The scene represents the distance to medical care.",
+      "cast": [],
+      "lines": ["दशरथ माँझी की पत्नी अस्पताल नहीं पहुँच पाईं।", "रास्ते में ही उनकी मौत हो गई।"],
+      "cuts": [
+        {"line": 2, "shot": "medium", "cast": [{"id": "manjhi", "pose": "sit", "x": 0.40, "expression": "sad"}]}
+      ]
+    },
+    {
+      "setting": "ridge",
+      "light": "dawn",
+      "shot": "close",
+      "visual": "Manjhi strikes a chisel at the base of the ridge. Dust catches the light with each stroke.",
+      "cast": [{"id": "manjhi", "pose": "chisel", "x": 0.44}],
+      "lines": ["माँझी ने छैनी और हथौड़ा उठाया।", "पत्थर पर पत्थर काटते हुए बाईस साल बीत गए।"],
+      "cuts": [
+        {"line": 2, "light": "dusk", "shot": "medium", "cast": [{"id": "older-manjhi", "pose": "chisel", "x": 0.52}]}
+      ]
+    },
+    {
+      "setting": "pass",
+      "light": "dawn",
+      "shot": "wide",
+      "visual": "The cut opens between the rocks. The audience sees a clear route through the ridge.",
+      "cast": [],
+      "lines": ["आख़िर उस पहाड़ी के बीच से रास्ता निकल आया।", "अब लोगों को पूरा पहाड़ घूमकर नहीं जाना पड़ता था।"],
+      "cuts": [
+        {"line": 2, "light": "day", "cast": [{"id": "older-manjhi", "pose": "stand", "x": 0.34, "expression": "happy"}, {"id": "villager", "pose": "walk", "x": 0.58}]}
+      ],
+      "hold": 1.15
+    }
+  ]
+}

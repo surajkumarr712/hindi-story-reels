@@ -1,0 +1,122 @@
+{
+  "title": "सावित्रीबाई की पाठशाला",
+  "slug": "savitribai-phule",
+  "sources": [
+    "https://www.ncert.nic.in/pdf/publication/otherpublications/Memorial-Lectures-Series/FINAL%20COVER%20OF%20SAVIRTIBAI%20PHULE.pdf#page=14",
+    "https://indianexpress.com/article/explained/explained-culture/savitribai-phule-birth-anniversary-9758276/lite/"
+  ],
+  "characters": [
+    {
+      "id": "savitribai",
+      "description": "An illustrated young Savitribai Phule with black hair tied in a low bun, a dark indigo outfit and a muted ochre drape.",
+      "skin": "#A86F51",
+      "outfit": "#465C82",
+      "accent": "#D5A35A",
+      "hair": "bun",
+      "hair_color": "#282436",
+      "build": "average",
+      "wardrobe": "sari"
+    },
+    {
+      "id": "jyotirao",
+      "description": "An illustrated young Jyotirao Phule in cream cotton with a dark red shoulder cloth.",
+      "skin": "#9B674C",
+      "outfit": "#D1BE9B",
+      "accent": "#A34E46",
+      "hair": "waves",
+      "hair_color": "#382D30",
+      "build": "slim",
+      "wardrobe": "dhoti"
+    },
+    {
+      "id": "pupil-one",
+      "description": "A schoolgirl with dark hair gathered back and a muted rose cotton outfit.",
+      "skin": "#925944",
+      "outfit": "#A96065",
+      "accent": "#E8C694",
+      "hair": "long",
+      "hair_color": "#312629",
+      "build": "child",
+      "wardrobe": "skirt"
+    },
+    {
+      "id": "pupil-two",
+      "description": "A schoolgirl with long dark hair and a moss green cotton outfit.",
+      "skin": "#B57F5A",
+      "outfit": "#62745B",
+      "accent": "#F2CA89",
+      "hair": "long",
+      "hair_color": "#2E292C",
+      "build": "child",
+      "wardrobe": "skirt"
+    }
+  ],
+  "scenes": [
+    {
+      "setting": "classroom",
+      "light": "dawn",
+      "shot": "wide",
+      "visual": "Establish a quiet classroom in nineteenth-century Pune, light coming through the window, a teacher and two children sharing the frame.",
+      "cast": [
+        {"id": "savitribai", "pose": "stand", "prop": "book", "x": 0.29, "facing": "right"},
+        {"id": "pupil-one", "pose": "sit", "x": 0.59, "facing": "left"},
+        {"id": "pupil-two", "pose": "sit", "x": 0.78, "facing": "left"}
+      ],
+      "lines": ["कभी लड़कियों की पढ़ाई का भी खुलकर विरोध होता था।", "उसी दौर में सावित्रीबाई फुले ने पुणे में पढ़ाना शुरू किया।"],
+      "cuts": [
+        {"line": 2, "shot": "close", "cast": [{"id": "savitribai", "pose": "stand", "prop": "book", "expression": "neutral"}]}
+      ]
+    },
+    {
+      "setting": "classroom",
+      "light": "day",
+      "shot": "medium",
+      "visual": "Show Savitribai as a learner with a book. Jyotirao is alongside her in the opening shot.",
+      "cast": [
+        {"id": "savitribai", "pose": "sit", "prop": "book", "x": 0.36, "facing": "right"},
+        {"id": "jyotirao", "pose": "stand", "x": 0.69, "facing": "left"}
+      ],
+      "lines": ["सावित्रीबाई ने पहले ख़ुद पढ़ना सीखा।", "फिर उन्होंने शिक्षिका बनने की तालीम ली।"],
+      "cuts": [
+        {"line": 2, "shot": "close", "light": "dusk", "cast": [{"id": "savitribai", "pose": "sit", "prop": "book", "x": 0.48}]}
+      ]
+    },
+    {
+      "setting": "wada",
+      "light": "day",
+      "shot": "wide",
+      "visual": "The two educators walk with books through a lane in Pune. Cut inside as class begins.",
+      "cast": [
+        {"id": "savitribai", "pose": "walk", "prop": "book", "x": 0.41, "facing": "right"},
+        {"id": "jyotirao", "pose": "walk", "x": 0.68, "facing": "right"}
+      ],
+      "lines": ["उन्होंने ज्योतिराव फुले के साथ मिलकर लड़कियों के लिए स्कूल खोला।", "सावित्रीबाई वहाँ खुद पढ़ाने लगीं।"],
+      "cuts": [
+        {"line": 2, "setting": "classroom", "shot": "medium", "cast": [{"id": "savitribai", "pose": "reach", "prop": "book", "x": 0.33}, {"id": "pupil-one", "pose": "sit", "x": 0.72, "facing": "left"}]}
+      ]
+    },
+    {
+      "setting": "wada",
+      "light": "dusk",
+      "shot": "medium",
+      "visual": "Savitribai carries her book through the street. Her determined walk stands for her continuing to teach despite opposition.",
+      "cast": [{"id": "savitribai", "pose": "walk", "prop": "book", "x": 0.46}],
+      "lines": ["लोगों ने उनका विरोध किया।", "फिर भी सावित्रीबाई ने पढ़ाना जारी रखा।"],
+      "cuts": [
+        {"line": 2, "setting": "classroom", "light": "dawn", "shot": "medium", "cast": [{"id": "savitribai", "pose": "reach", "prop": "book", "x": 0.30}, {"id": "pupil-two", "pose": "sit", "x": 0.71, "facing": "left"}]}
+      ]
+    },
+    {
+      "setting": "classroom",
+      "light": "day",
+      "shot": "close",
+      "visual": "The focus passes to two girls with books of their own. End on the opportunity the schools created.",
+      "cast": [
+        {"id": "pupil-one", "pose": "sit", "prop": "book", "x": 0.33, "facing": "right", "expression": "happy"},
+        {"id": "pupil-two", "pose": "sit", "prop": "book", "x": 0.68, "facing": "left", "expression": "happy"}
+      ],
+      "lines": ["आगे चलकर पुणे में लड़कियों के लिए और स्कूल खुले।"],
+      "hold": 1.15
+    }
+  ]
+}

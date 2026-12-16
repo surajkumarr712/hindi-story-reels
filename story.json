@@ -1,0 +1,77 @@
+{
+  "title": "एक आदमी, एक जंगल",
+  "slug": "jadav-payeng",
+  "sources": [
+    "https://english.icfre.gov.in/pdf/UserFiles/File/Institute-RFRI-2011/2016/World-Env-Day_13Jun16.pdf#page=1",
+    "https://india.mongabay.com/2018/05/mulai-kathoni-a-young-mans-dream-is-now-a-thriving-peoples-forest/"
+  ],
+  "characters": [
+    {
+      "id": "young-jadav",
+      "description": "Illustrated young Jadav Payeng in Assam, with wavy black hair, medium brown skin, a faded indigo cotton shirt and a red Assamese gamocha over one shoulder. Lean build.",
+      "skin": "#AC7051",
+      "outfit": "#385E77",
+      "accent": "#A34F4A",
+      "hair": "waves",
+      "hair_color": "#27282C",
+      "build": "slim"
+    },
+    {
+      "id": "older-jadav",
+      "description": "An older Jadav Payeng with the same face shape, now with short silver hair and weathered cheeks, wearing a faded indigo shirt with a red Assamese gamocha.",
+      "skin": "#AC7051",
+      "outfit": "#385E77",
+      "accent": "#A34F4A",
+      "hair": "short",
+      "hair_color": "#BFB5A4",
+      "build": "slim"
+    }
+  ],
+  "scenes": [
+    {
+      "setting": "riverbank",
+      "light": "dawn",
+      "shot": "wide",
+      "visual": "A broad, nearly bare sandbar on the Brahmaputra floodplain in Assam, dawn light across cool blue water, and young Jadav just above the waterline looking toward the empty ground.",
+      "cast": [{"id": "young-jadav", "pose": "stand", "expression": "worried"}],
+      "lines": [
+        "क्या एक इंसान पूरा जंगल उगा सकता है?",
+        "असम में जादव पायेंग ने कर दिखाया।"
+      ]
+    },
+    {
+      "setting": "riverbank",
+      "light": "day",
+      "shot": "medium",
+      "visual": "Young Jadav kneels where the sand meets the soil, guiding a delicate sapling into the earth. Frame his face and his hands so the scale of the sapling is easy to see.",
+      "cast": [{"id": "young-jadav", "pose": "kneel", "prop": "sapling"}],
+      "lines": [
+        "ब्रह्मपुत्र के एक रेतीले टापू पर पेड़ बहुत कम थे।",
+        "जादव ने वहाँ पौधे लगाने शुरू किए।"
+      ]
+    },
+    {
+      "setting": "field",
+      "light": "dusk",
+      "shot": "medium",
+      "visual": "Late afternoon. Jadav walks toward a strip of young trees carrying another sapling. Low grasses and distant water mark the same Assam landscape.",
+      "cast": [{"id": "young-jadav", "pose": "walk", "prop": "sapling"}],
+      "lines": [
+        "साल बीतते गए।",
+        "वे पौधे लगाते रहे और उनकी देखभाल करते रहे।"
+      ]
+    },
+    {
+      "setting": "forest",
+      "light": "dawn",
+      "shot": "wide",
+      "visual": "Reveal how the bare ground became a dense forest. Tall trees and many layers of leaves surround older Jadav, standing small beneath the canopy.",
+      "cast": [{"id": "older-jadav", "pose": "stand", "expression": "happy"}],
+      "lines": [
+        "धीरे-धीरे उस रेत पर एक घना जंगल उग आया।",
+        "आज उसे मोलाई वन के नाम से जाना जाता है।"
+      ],
+      "hold": 1.0
+    }
+  ]
+}

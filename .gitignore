@@ -1,0 +1,9 @@
+/.reel-cache/
+/output/
+__pycache__/
+/.venv/
+/.env
+/.env.*
+/*.mp4
+/*.m4a
+.DS_Store
